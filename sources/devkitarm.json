@@ -1,7 +1,7 @@
 {
   "imageName": "devkitpro/devkitarm",
-  "imageDigest": "sha256:0e0a00e966f32121297ad8ebceabf5e9ca0a408f3c020fdf21384e03b499f3a0",
-  "hash": "sha256-qTir3E2yQQgQlSmLiZdMKhd6CCFXTpcYK0t1v58GSnI=",
+  "imageDigest": "sha256:4debd5b33cf4361a557b6bf3be5ff823804868125ce1429912f1a4e773e7ac5d",
+  "hash": "sha256-+O4c6T3tmHaFflbImzS95hhSJ4oMbYgngt0tuf6CifQ=",
   "finalImageName": "devkitpro/devkitarm",
   "finalImageTag": "latest"
 }

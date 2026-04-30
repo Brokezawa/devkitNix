@@ -1,7 +1,7 @@
 {
   "imageName": "devkitpro/devkitppc",
-  "imageDigest": "sha256:f6e17cfed21368913d289d42b7ad1897ca4f699ca4e53ae4b4715cddadec2c7a",
-  "hash": "sha256-2GHm60wTFudgvXkZb79ccIXbAjyozt8YLzy34DycNGs=",
+  "imageDigest": "sha256:db8e39c73546d461d5606dc7dfed462a7d5957498502562e3b46769d02496cc1",
+  "hash": "sha256-fYPN6HGULWrgwxjKdlfJOW+X64KC2aezQBtrerCOlzU=",
   "finalImageName": "devkitpro/devkitppc",
   "finalImageTag": "latest"
 }
